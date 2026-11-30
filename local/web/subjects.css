@@ -1,0 +1,37 @@
+/* Subject portals — uses the Vector-2022 tokens from wiki.css (light + dark). */
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;}
+.sp-card{display:flex;flex-direction:column;gap:3px;border:1px solid var(--border-light);background:var(--bg-subtle);padding:9px 12px 8px;color:var(--text);border-radius:2px;line-height:1.4;}
+.sp-card:hover{background:var(--bg-hover);border-color:var(--link);text-decoration:none;}
+.sp-card b{color:var(--link);font-size:1.02em;font-weight:700;}
+.sp-card span{color:var(--muted);font-size:.86em;}
+.sp-card small{color:var(--faint);font-size:.8em;margin-top:auto;padding-top:5px;}
+.sp-main{margin-top:0;}
+.sp-main h2 .hsub{font-family:var(--sans);font-size:.6em;float:right;padding-top:.35em;}
+
+/* portal page */
+.sp-chips{display:flex;flex-wrap:wrap;gap:6px;margin:.6em 0 .2em;}
+.sp-chip{display:inline-block;border:1px solid var(--border-light);background:var(--bg-subtle);padding:1px 9px;border-radius:12px;font-size:.86em;color:var(--text);}
+.sp-chip b{color:var(--muted);font-weight:600;margin-left:3px;}
+.sp-chip:hover{background:var(--bg-hover);text-decoration:none;}
+.sp-chip.on{background:var(--bg-chip);border-color:var(--link);}
+.sp-ctrl{margin:.3em 0 .6em;}
+.sp-grid2{margin-top:10px;}
+.sp-grid2 .mp-box{scroll-margin-top:70px;}
+.sp-grid2 .mb ul{margin:0 0 .3em 1.2em;}
+.sp-grid2 .mb li{margin-bottom:.25em;}
+.sp-more{margin-top:.5em;font-size:.92em;}
+.sp-more summary{cursor:pointer;color:var(--link);}
+.sp-rel{list-style:none;margin:0!important;}
+.sp-rel li{margin-bottom:.55em!important;}
+.sp-cols ul{list-style:none;margin-left:0;column-width:24em;column-gap:2em;}
+.sp-cols li{break-inside:avoid;margin-bottom:.25em;}
+.sp-nav td{padding:6px 10px;line-height:1.9;text-align:center;}
+.sp-nav td a+a::before,.sp-nav td b+a::before,.sp-nav td a+b::before{content:' · ';color:var(--text);font-weight:700;}
+.sp-sr{margin-top:-4px;}
+.collapsed-more{display:none;}
+
+/* foot of an instrument page */
+.portalbar{display:flex;align-items:baseline;gap:10px;border:1px solid var(--border-light);background:var(--bg);padding:6px 10px;margin-top:1.2em;font-size:.9em;clear:both;}
+.portalbar .pb-i{color:var(--muted);font-size:1.15em;}
+.portalbar a+a::before{content:' · ';color:var(--text);font-weight:700;}
+.portalbar+.catlinks{margin-top:.5em;}
